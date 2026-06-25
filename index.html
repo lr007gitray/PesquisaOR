@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pesquisa Religiosa</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #eef2f7;
+  margin: 0;
+}
+
+.container {
+  max-width: 750px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+h3 {
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.opcao {
+  margin: 6px 0;
+}
+
+input[type="text"], input[type="date"], input[type="time"] {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-top: 5px;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  background: #007BFF;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<img src="banner.jpg" style="width:100%; border-radius:10px; margin-bottom:5px;">
+
+<div class="container">
+<h1>🔍🕵️ SUA OPINIÃO É MUITO IMPORTANTE.</h1>
+
+<form>
+
+<div class="card">
+<h3>01. NA SUA OPINIÃO, DEUS EXISTE??? </h3>
+<div class="opcao"><input type="radio" name="q1" value="SIM"> SIM</div>
+<div class="opcao"><input type="radio" name="q1" value="NÃO"> NÃO</div>
+</div>
+
+<div class="card">
+<h3>02. COMO VOCÊ VÈ A SITUAÇÃO DO MUNDO ATUAL??? </h3>
+<div class="opcao"><input type="radio" name="q2" value="MELHOR QUE NO PASSADO"> MELHOR QUE NO PASSADO</div>
+<div class="opcao"><input type="radio" name="q2" value="PIORANDO A CADA DIA"> PIORANDO A CADA DIA</div>
+</div>
+
+<div class="card">
+<h3>03. POR QUE O MUNDO ESTÁ NESTA SITUAÇÃO??? </h3>
+<div class="opcao"><input type="checkbox" value="FALTA DE EMPREGO"> FALTA DE EMPREGO</div>
+<div class="opcao"><input type="checkbox" value="FALTA DE RELIGIÃO"> FALTA DE RELIGIÃO</div>
+<div class="opcao"><input type="checkbox" value="FALTA DE AMOR"> FALTA DE AMOR</div>
+<div class="opcao"><input type="checkbox" value="CUMPRIMENTO DE PROFECIA"> CUMPRIMENTO DE PROFECIA</div>
+</div>
+
+<div class="card">
+<h3>04. COM QUE FREQUÊNCIA  VOCÊ VAI A IGREJA??? </h3>
+<div class="opcao"><input type="radio" name="q4" value="SEMANALMENTE"> SEMANALMENTE</div>
+<div class="opcao"><input type="radio" name="q4" value="MENSALMENTE"> MENSALMENTE</div>
+<div class="opcao"><input type="radio" name="q4" value="RARAMENTE"> RARAMENTE</div>
+<div class="opcao"><input type="radio" name="q4" value="NUNCA"> NUNCA</div>
+</div>
+
+<div class="card">
+<h3>05. QUAL IGREJA VOCÊ FREQUENTA ATUALMENTE??? </h3>
+<input type="text" id="q5">
+</div>
+
+<div class="card">
+<h3>06. DE ACORDO COM SUA COMPREENSÃO QUEM É JESUS??? </h3>
+<div class="opcao"><input type="radio" name="q6" value="FILHO DE DEUS"> FILHO DE DEUS</div>
+<div class="opcao"><input type="radio" name="q6" value="SALVADOR"> SALVADOR</div>
+<div class="opcao"><input type="radio" name="q6" value="CRIADOR"> CRIADOR</div>
+<div class="opcao"><input type="radio" name="q6" value="OUTRA OPINIÃO"> OUTRA OPINIÃO</div>
+<div class="opcao"><input type="radio" name="q6" value="NÃO SABE"> NÃO SABE</div>
+</div>
+
+<div class="card">
+<h3>07. VOCÊ CRÊ QUE JESUS VIRÁ OUTRA VEZ??? </h3>
+<div class="opcao"><input type="radio" name="q7" value="SIM"> SIM</div>
+<div class="opcao"><input type="radio" name="q7" value="NÃO"> NÃO</div>
+<div class="opcao"><input type="radio" name="q7" value="TENHO DÚVIDAS"> TENHO DÚVIDAS</div>
+</div>
+
+<div class="card">
+<h3>08. O QUE VOCÊ ACHA QUE PODE SER FEITO PARA ATRAIR A ATENÇÃO DOS JOVENS PARA AS COISAS ESPIRITUAIS??? </h3>
+<input type="text" id="q8">
+</div>
+
+<div class="card">
+<h3>09. VOCÊ ACHA QUE EXISTE VIDA APÓS A MORTE??? </h3>
+<div class="opcao"><input type="radio" name="q9" value="SIM"> SIM</div>
+<div class="opcao"><input type="radio" name="q9" value="NÃO"> NÃO</div>
+<div class="opcao"><input type="radio" name="q9" value="NÃO SEI DIZER"> NÃO SEI DIZER</div>
+</div>
+
+<div class="card">
+<h3>10. VOCÊ TEM UMA BÍBLIA EM SUA CASA??? </h3>
+<div class="opcao"><input type="radio" name="q10" value="SIM"> SIM</div>
+<div class="opcao"><input type="radio" name="q10" value="NÃO"> NÃO</div>
+</div>
+
+<div class="card">
+<h3>11. VOCÊ ACREDITA QUE A BÍBLIA É A PALAVRA DE DEUS??? </h3>
+<div class="opcao"><input type="radio" name="q11" value="SIM"> SIM</div>
+<div class="opcao"><input type="radio" name="q11" value="NÃO"> NÃO</div>
+</div>
+
+<div class="card">
+<h3>12. VOCÊ ACHA QUE ENTENDE A BÍBLIA TÃO BEM COMO GOSTARIA DE ENTENDÊ-LA??? </h3>
+<div class="opcao"><input type="radio" name="q12" value="SIM, COMPREENDO MUITO BEM"> SIM, COMPREENDO MUITO BEM</div>
+<div class="opcao"><input type="radio" name="q12" value="ENTENDO MAIS OU MENOS"> ENTENDO MAIS OU MENOS</div>
+<div class="opcao"><input type="radio" name="q12" value="NÃO ENTENDO NADA"> NÃO ENTENDO NADA</div>
+</div>
+
+<div class="card">
+<h3>13. DE 01 À 05, QUAL É SEU NÍVEL DE INTERESSE NAS COISAS DE DEUS??? </h3>
+<input type="text" id="q13">
+</div>
+
+<div class="card">
+<h3>14. SE VOCÊ TIVESSE OPORTUNIDADE GOSTARIA DE ESTUDAR COM MAIS PROFUNDIDADE A PALAVRA DE DEUS??? </h3>
+<div class="opcao"><input type="radio" name="q14" value="SIM, GOSTARIA MUITO"> SIM, GOSTARIA MUITO</div>
+<div class="opcao"><input type="radio" name="q14" value="AGORA NÃO, TALVEZ NUM OUTRO MOMENTO"> AGORA NÃO, TALVEZ NUM OUTRO MOMENTO</div>
+<div class="opcao"><input type="radio" name="q14" value="NÃO ME INTERESSO"> NÃO ME INTERESSO</div>
+</div>
+
+<div class="card">
+<h3>17. QUAL O MELHOR DIA DA SEMANA PARA VOCÊ FAZER SEUS ESTUDOS??? </h3>
+<input type="text" id="dia">
+</div>
+
+<div class="card">
+<h3>18. QUAL O MELHOR HORÁRIO PARA VOCÊ FAZER SEUS ESTUDOS??? </h3>
+<input type="time" id="horario">
+</div>
+
+<div class="card">
+<h3>DADOS PESSOAIS</h3>
+<input type="text" id="nome" placeholder="SEU NOME COMPLETO">
+<input type="date" id="nascimento">
+<input type="text" id="telefone" placeholder="TELEFONE (WHATSAPP)">
+<input type="text" id="endereco" placeholder="ENDEREÇO COMPLETO">
+</div>
+
+<button type="button" onclick="enviarWhats()">ENVIAR RESPOSTAS</button>
+
+</form>
+</div>
+
+<script>
+function enviarWhats() {
+  let q14 = document.querySelector('input[name="q14"]:checked')?.value || "";
+  let dia = document.getElementById('dia').value;
+  let horario = document.getElementById('horario').value;
+
+  let nome = document.getElementById('nome').value;
+  let nascimento = document.getElementById('nascimento').value;
+  let telefone = document.getElementById('telefone').value;
+  let endereco = document.getElementById('endereco').value;
+
+  let mensagem = `📋 PESQUISA DE OPINIÃO RELIGIOSA
+
+14. ${q14}
+17. ${dia}
+18. ${horario}
+
+👤 ${nome}
+🎂 ${nascimento}
+📱 ${telefone}
+📍 ${endereco}`;
+
+  let numero = "5511975521048";
+
+  let url = `https://wa.me/${numero}?text=${encodeURIComponent(mensagem)}`;
+  window.open(url, '_blank');
+}
+</script>
+
+<div style="
+  text-align:center;
+  margin-top:30px;
+  padding:15px;
+  font-size:14px;
+  color:#777;
+">
+😎 Desenvolvido por RAYPROJECTS
+</div>
+
+</body>
+</html>
